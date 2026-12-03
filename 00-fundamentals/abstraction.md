@@ -85,4 +85,4 @@ class Bird extends Animal implements Flyable   { public void fly()  {...} }
 - **Can abstract methods be `private`/`final`/`static`?** No, each contradicts the need to be overridden.
 - **Can abstract class implement an interface without implementing its methods?** Yes; the concrete subclass must.
 
-> See also: [interfaces-vs-abstract-classes](../interfaces-vs-abstract-classes/README.md)
+> See also: [interfaces-vs-abstract-classes](00-fundamentals/interfaces-vs-abstract-classes.md)
